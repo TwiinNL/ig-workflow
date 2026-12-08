@@ -1,6 +1,6 @@
 # ig-workflow
 
-FHIR R4 implementation guide for the technical specification of TA Workflow, part of the technical core of the Twiin Afsprakenstelsel (TA Workflow 0.4 (draft)).
+FHIR R4 implementation guide for the technical specification of TA Workflow, part of the technical core of the Twiin Afsprakenstelsel (TA Workflow 0.6 (draft)).
 
 - Package id: `nl.twiin.fhir.r4.workflow`
 - Canonical: https://fhir.twiin.nl/ig/workflow
@@ -23,9 +23,9 @@ The publication of `0.5.0-draft` is a working release (`mode: working` in `publi
 
 Consequence of a working release: each published version holds the IG at its own path, here `https://fhir.twiin.nl/ig/workflow/0.5.0-draft/` next to the unchanged `0.3.0-draft/` and `0.4.0-draft/`; the root of the canonical holds no copy and no redirects, and no version is marked current. `0.1.0-draft` was removed from the site after `0.1.1-draft` was published ([TwiinNL/fhir#9](https://github.com/TwiinNL/fhir/pull/9)); the git tag `v0.1.0-draft` remains. Releases before 1.0.0 are published as -draft working releases; a milestone release follows at 1.0.0.
 
-The IG refers to "TA Workflow 0.4 (draft)" in `index.md` and this README, without a link.
+The IG refers to "TA Workflow 0.6 (draft)" in `index.md` and this README, without a link.
 
-- TODO: link "TA Workflow 0.4" in `index.md` and this README in a patch release, once 0.4 is published.
+- TODO: link "TA Workflow 0.6" in `index.md` and this README in a patch release, once 0.6 is published.
 
 The release notes of all versions are on the page [Changes](input/pagecontent/changes.md).
 
