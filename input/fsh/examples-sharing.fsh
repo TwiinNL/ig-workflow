@@ -12,11 +12,10 @@ RuleSet: SharingTaskBase
 * identifier.value = "853df82f-91b5-4d26-8663-c472b5899a38"
 * insert PlacerRequester
 * insert OwnerA
-* insert TypeOfWork
 
 RuleSet: SharingDressingInput
-* input[1].type.text = "Dressing type"
-* input[1].valueString = "Hydrocolloid dressing; the interval of the changes is to be confirmed."
+* input[0].type.text = "Dressing type"
+* input[0].valueString = "Hydrocolloid dressing; the interval of the changes is to be confirmed."
 
 Instance: 3e358483-ec50-469b-94d0-54b6bc5ea7d8
 InstanceOf: TwiinWorkflowServiceRequest
@@ -80,8 +79,8 @@ Description: "Step 3. The Placer provides the information by adding an entry to 
 * code = TAWorkflowCS#request-fulfillment
 * insert SharingTaskBase
 * insert SharingDressingInput
-* input[2].type.text = "Dressing change interval"
-* input[2].valueString = "Every 3 days."
+* input[1].type.text = "Dressing change interval"
+* input[1].valueString = "Every 3 days."
 * lastModified = "2026-10-20T11:00:00+02:00"
 
 // Step 4: the candidate removes awaiting-information.
@@ -94,8 +93,8 @@ Description: "Step 4. The candidate removes businessStatus and statusReason (TA 
 * code = TAWorkflowCS#request-fulfillment
 * insert SharingTaskBase
 * insert SharingDressingInput
-* input[2].type.text = "Dressing change interval"
-* input[2].valueString = "Every 3 days."
+* input[1].type.text = "Dressing change interval"
+* input[1].valueString = "Every 3 days."
 * lastModified = "2026-10-20T11:30:00+02:00"
 
 // Step 5: after selection.
@@ -110,8 +109,8 @@ Description: "Step 5. The Placer selects the candidate: businessStatus selected,
 * for = Reference(Patient/3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90)
 * insert SharingTaskBase
 * insert SharingDressingInput
-* input[2].type.text = "Dressing change interval"
-* input[2].valueString = "Every 3 days."
-* input[3].type = TAWorkflowCS#available-resource
-* input[3].valueReference = Reference(Observation/8d97c695-4ece-45fb-96e0-a216398978fa)
+* input[1].type.text = "Dressing change interval"
+* input[1].valueString = "Every 3 days."
+* input[2].type = TAWorkflowCS#available-resource
+* input[2].valueReference = Reference(Observation/8d97c695-4ece-45fb-96e0-a216398978fa)
 * lastModified = "2026-10-22T11:00:00+02:00"

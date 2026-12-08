@@ -4,13 +4,13 @@ This page is informative. It lists the artifacts in this guide and the section o
 
 | Artifact | Based on | TA section |
 |---|---|---|
-| [Twiin Coordination Task](StructureDefinition-twiin-coordination-task.html) | `coordination-task` (COW IG 1.0.0-ballot) | Summary of the profiles → Coordination Task; Coordination Task; Status of the Coordination Task; Patient context and readability; Type of work on the Task; Sharing additional content; Search parameters |
+| [Twiin Coordination Task](StructureDefinition-twiin-coordination-task.html) | `coordination-task` (COW IG 1.0.0-ballot) | Summary of the profiles → Coordination Task; Coordination Task; Status of the Coordination Task; Patient context and readability; Sharing additional content; Search parameters |
 | [Twiin Cancellation Request Task](StructureDefinition-twiin-cancellation-request-task.html) | `cancellation-request-task` (COW IG 1.0.0-ballot) | Summary of the profiles → Cancellation Request Task; Cancellation Request Task |
 | [Twiin Authorization Cancellation Request Task](StructureDefinition-twiin-authorization-cancellation-request-task.html) | `Task` (FHIR R4) | Summary of the profiles → Authorization Cancellation Request Task; Cancellation by the Fulfiller |
 | [Twiin Workflow ServiceRequest](StructureDefinition-twiin-workflow-servicerequest.html) | `ServiceRequest` (FHIR R4) | Summary of the profiles → ServiceRequest; Request; Patient context and readability. `priority` is mustSupport. |
 | [Twiin Workflow Subscription](StructureDefinition-twiin-workflow-subscription.html) | `twiin-subscription` (Twiin Notifications 0.2.0-draft) | Subscription |
 
-Task.owner and Task.location refer to a HealthcareService and a Location, with the type and a complete identifier (system, value and the identifier of its assigner) required. That they are profiled by GF Addressing is not expressed in the artifacts of this guide (see [Requirements not expressed in artifacts](requirements-not-in-artifacts.html)). The invariant `twiin-aid-1` excludes an assigner identified by a KvK number; the profiles do not fix the system of the assigner. The URA is always identified with the system `http://fhir.nl/fhir/NamingSystem/ura`, on the assigner as on Task.requester, as in GF Addressing.
+Task.owner and Task.location refer to a HealthcareService and a Location, with the type and a complete identifier (system, value and the identifier of its assigner) required. Their targetProfile is NL-GF-HealthcareService and NL-GF-Location of GF Addressing: [Generic Functions for data exchange – Implementation Guide, version 26.2.0](https://fhir.generiekefuncties.nl/26.2.0/index.html) (package `nl.generiekefuncties.fhir`); the reference carries the identifier from the AssignedId slice of that profile. The invariant `twiin-aid-1` excludes an assigner identified by a KvK number; the profiles do not fix the system of the assigner. The URA is always identified with the system `http://fhir.nl/fhir/NamingSystem/ura`, on the assigner as on Task.requester, as in GF Addressing.
 
 COW IG defines no profile for the Authorization Cancellation Request Task. Its requester is the Fulfiller as an organization, identified by its URA, as its owner is the Placer: FHIR R4 does not allow Task.requester to refer to a HealthcareService (TA section Summary of the profiles → Authorization Cancellation Request Task).
 
@@ -79,4 +79,4 @@ The capability statement imports the Twiin Subscription Server of TA Notificatio
 
 The page [Example scenarios](example-scenarios.html) shows the main scenarios with their own instances. The page [Example: reselection](example-reselection.html) shows one scenario in the Multiple Fulfillers Pattern with its own instances. The page [Example: sharing additional content](example-sharing.html) shows how the Placer shares content in Task.input and how a candidate asks for information.
 
-The examples are not taken from the TA, which contains none. Hosts, identifiers, the topic URL and the ActivityDefinition URL are invented; the type of work uses SNOMED CT 308292007, which the TA names as the code of eOverdracht.
+The examples are not taken from the TA, which contains none. Hosts, identifiers, the topic URL and the ActivityDefinition URL are invented; ServiceRequest.code uses SNOMED CT 308292007, which the TA names as the code of eOverdracht.

@@ -1,6 +1,6 @@
 This page is informative. It shows how the Placer shares additional content in Task.input, before and after selection, and how a candidate asks for information. The requirements are in the TA: Sharing additional content; Business status; Patient context and readability.
 
-One Placer, one [Patient](Patient-3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90.html), one [Request](ServiceRequest-3e358483-ec50-469b-94d0-54b6bc5ea7d8.html) and one candidate, the HealthcareService `wondzorg-thuis`. The type of work is SNOMED CT 308292007 (eOverdracht).
+One Placer, one [Patient](Patient-3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90.html), one [Request](ServiceRequest-3e358483-ec50-469b-94d0-54b6bc5ea7d8.html) and one candidate, the HealthcareService `wondzorg-thuis`. ServiceRequest.code is SNOMED CT 308292007 (eOverdracht).
 
 ### Steps
 

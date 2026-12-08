@@ -1,5 +1,5 @@
-// Scenarios of the page Example scenarios. Fulfillers A and B, the Patient, PlacerRequester,
-// TypeOfWork and AssignedId are those of examples.fsh. One instance exists per state; instances with
+// Scenarios of the page Example scenarios. Fulfillers A and B, the Patient, PlacerRequester
+// and AssignedId are those of examples.fsh. One instance exists per state; instances with
 // the same Task.identifier.value (or ServiceRequest.identifier.value) are one resource in successive
 // states. The IG holds one instance per id, so the ids differ.
 
@@ -10,7 +10,6 @@ RuleSet: ScenarioTask(focus, identifier)
 * identifier.system = "https://placer.example.org/task"
 * identifier.value = "{identifier}"
 * insert PlacerRequester
-* insert TypeOfWork
 
 RuleSet: ScenarioRequest(identifier, authoredOn)
 * identifier.system = "https://placer.example.org/servicerequest"
@@ -30,7 +29,7 @@ RuleSet: FulfillA
 * for = Reference(Patient/3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90)
 * insert OwnerA
 
-// The entries the Placer makes available, after the type of work.
+// The entries the Placer makes available.
 RuleSet: AvailableEntries
 * input[availableResource].type = TAWorkflowCS#available-resource
 * input[availableResource].valueReference = Reference(Patient/3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90)
@@ -247,7 +246,6 @@ RuleSet: Scenario5CancellationRequest
 * reasonCode.text = "The patient has been admitted to hospital."
 * insert PlacerRequester
 * insert OwnerA
-* insert TypeOfWork
 
 Instance: c2b03781-d9f7-40e2-ba3d-d68d47f055b5
 InstanceOf: TwiinCancellationRequestTask

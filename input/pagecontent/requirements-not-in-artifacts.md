@@ -4,7 +4,7 @@ This page is informative. Many requirements of TA Workflow concern behaviour, ac
 |---|---|
 | Hosting of the Coordination Task at the Placer | Design Choices; Coordination Task |
 | Coordination Task only for a HealthcareService and topic with a Subscription, at the base URL at which the Task is hosted, with status active or error | Actors; Subscription |
-| Task.owner and Task.location refer to a HealthcareService and a Location as profiled by GF Addressing (NL-GF-HealthcareService, NL-GF-Location), by the identifier from their AssignedId slice. | Summary of the profiles → Coordination Task, Cancellation Request Task; Search parameters |
+| Task.owner and Task.location identify the HealthcareService and the Location by the identifier from the AssignedId slice of NL-GF-HealthcareService and NL-GF-Location ([Generic Functions for data exchange – Implementation Guide, version 26.2.0](https://fhir.generiekefuncties.nl/26.2.0/index.html), package `nl.generiekefuncties.fhir`). The targetProfile is in the profiles; that the identifier is the one from AssignedId is not | Summary of the profiles → Coordination Task, Cancellation Request Task; Search parameters |
 | Owner identifier resolves to exactly one HealthcareService | Coordination Task; Subscription; Search parameters |
 | Recording of the accountable organization and access control | Coordination Task; Write access |
 | Elements the Fulfiller may change (status, businessStatus, statusReason, executionPeriod, lastModified and output, and adding and removing entries of Task.input with type information-request), and the reserved values: the code selected in Task.businessStatus and the code not-selected in Task.statusReason are reserved for the Placer, the type information-request in Task.input for the Fulfiller | Write access |
@@ -20,7 +20,7 @@ This page is informative. Many requirements of TA Workflow concern behaviour, ac
 | Until selection, no data that directly identifies the patient in the Request, and no information that identifies the patient elsewhere, unless the use case identifies the patient to candidates before selection | Patient context and readability; Sharing additional content |
 | Task.for refers to the same Patient as ServiceRequest.subject. That it is set at creation and uses Reference.reference is in the profile (for 1..1, for.reference 1..1); the selection does not set it | Patient context and readability |
 | Cancellation Request Task only when the Coordination Task is in-progress | Cancellation Request Task |
-| Same owner and type of work on a Cancellation Request Task as on its Coordination Task | Summary of the profiles → Cancellation Request Task; Cancellation Request Task; Type of work on the Task |
+| Same owner on a Cancellation Request Task as on its Coordination Task | Summary of the profiles → Cancellation Request Task; Cancellation Request Task |
 | Coordination Task to cancelled (not failed) after an accepted Cancellation Request Task | After an accepted Cancellation Request |
 | Who may create an Authorization Cancellation Request Task: a Fulfiller that has a Coordination Task with Task.code fulfill for the same Request, whose status is not cancelled or entered-in-error | Write access; Cancellation by the Fulfiller |
 | Handling the end of a Coordination Task | Handling the End of a Coordination Task |
@@ -28,7 +28,7 @@ This page is informative. Many requirements of TA Workflow concern behaviour, ac
 | Requirements on SubscriptionTopics of use cases, including the filters owner:identifier and owner-assigner (on Task.owner.identifier.assigner.identifier) | SubscriptionTopic; Use-case agreements under TA Notifications |
 | The filter `owner:identifier` identifies exactly one HealthcareService; the filter `owner-assigner` carries the URA of the organization that provides the HealthcareServices | Subscription; Search parameters |
 | channel.endpoint begins with the address of an Endpoint with payloadType Notification in HealthcareService.endpoint, or, for a Subscription on owner-assigner, in Organization.endpoint, compared per path segment | Subscription |
-| Per organization, topic and base URL either one Subscription per HealthcareService or one Subscription for the organization (which also serves HealthcareServices registered later), not both; endpoint; heartbeat interval | Subscription |
+| Per organization, topic and base URL either one Subscription per HealthcareService or one Subscription for the organization (which also serves HealthcareServices registered later), not both; endpoint | Subscription |
 | No authorization value in notifications | Authorization value |
 | Resynchronization by search | Resynchronization |
 | Routing by the Fulfiller | Routing by the Fulfiller |

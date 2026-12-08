@@ -29,26 +29,6 @@
       }
     }
   },
-  "input": [
-    {
-      "type": {
-        "coding": [
-          {
-            "code": "type-of-work",
-            "system": "https://fhir.twiin.nl/ig/workflow/CodeSystem/ta-workflow"
-          }
-        ]
-      },
-      "valueCodeableConcept": {
-        "coding": [
-          {
-            "code": "308292007",
-            "system": "http://snomed.info/sct"
-          }
-        ]
-      }
-    }
-  ],
   "requester": {
     "identifier": {
       "system": "http://fhir.nl/fhir/NamingSystem/ura",

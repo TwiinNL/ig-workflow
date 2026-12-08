@@ -30,17 +30,12 @@ RuleSet: LocationA
 * location.type = "Location"
 * insert AssignedId(location.identifier, https://fulfiller-a.example.org/location, vestiging-centrum, 87654321)
 
-RuleSet: TypeOfWork
-* input[typeOfWork].type = TAWorkflowCS#type-of-work
-* input[typeOfWork].valueCodeableConcept = $sct#308292007
-
 RuleSet: CoordinationTaskBase
 * intent = #order
 * for = Reference(Patient/3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90)
 * focus = Reference(ServiceRequest/0b7c5d0e-6f3a-4c2b-9e1d-8a4f2c6b3d75)
 * authoredOn = "2026-10-09T09:00:00+02:00"
 * insert PlacerRequester
-* insert TypeOfWork
 
 Instance: 3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90
 InstanceOf: Patient
@@ -87,8 +82,8 @@ Description: "A bidding task in the Multiple Fulfillers Pattern before selection
 * insert CoordinationTaskBase
 * insert OwnerA
 * insert LocationA
-* input[1].type.text = "Care need summary"
-* input[1].valueString = "Requires help with mobility and daily wound care; no special diet."
+* input[0].type.text = "Care need summary"
+* input[0].valueString = "Requires help with mobility and daily wound care; no special diet."
 
 Instance: a41c7e2b-5f9d-4e3a-8c6b-2d7f1e9a5b38
 InstanceOf: TwiinCoordinationTask
@@ -161,7 +156,7 @@ Instance: 5b9d3e7f-1a2c-4f6e-8d4b-9e2a7c1f3b56
 InstanceOf: TwiinCancellationRequestTask
 Usage: #example
 Title: "Cancellation Request Task"
-Description: "The Placer asks the Fulfiller to stop work that has started. focus refers to the Coordination Task, owner and the type of work are the same as on that Task (TA sections Cancellation Request Task; Cancellation Request (After in-progress))."
+Description: "The Placer asks the Fulfiller to stop work that has started. focus refers to the Coordination Task, owner is the same as on that Task (TA sections Cancellation Request Task; Cancellation Request (After in-progress))."
 * identifier.system = "https://placer.example.org/task"
 * identifier.value = "5b9d3e7f-1a2c-4f6e-8d4b-9e2a7c1f3b56"
 * status = #requested
@@ -171,7 +166,6 @@ Description: "The Placer asks the Fulfiller to stop work that has started. focus
 * authoredOn = "2026-10-13T10:00:00+02:00"
 * insert PlacerRequester
 * insert OwnerA
-* insert TypeOfWork
 
 Instance: 9c4a1f8e-7d3b-4e2a-b6f9-3a8e5d2c7b14
 InstanceOf: TwiinAuthorizationCancellationRequestTask
