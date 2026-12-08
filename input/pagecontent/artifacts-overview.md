@@ -4,7 +4,7 @@ This page is informative. It lists the artifacts in this guide and the section o
 
 | Artifact | Based on | TA section |
 |---|---|---|
-| [Twiin Coordination Task](StructureDefinition-twiin-coordination-task.html) | `coordination-task` (COW IG 1.0.0-ballot) | Summary of the profiles → Coordination Task; Coordination Task; Status of the Coordination Task; Patient context and readability; Type of work on the Task; Sharing additional content; Search parameters |
+| [Twiin Coordination Task](StructureDefinition-twiin-coordination-task.html) | `coordination-task` (COW IG 1.0.0-ballot) | Summary of the profiles → Coordination Task; Coordination Task; Status of the Coordination Task; Patient context and readability; Sharing additional content; Search parameters |
 | [Twiin Cancellation Request Task](StructureDefinition-twiin-cancellation-request-task.html) | `cancellation-request-task` (COW IG 1.0.0-ballot) | Summary of the profiles → Cancellation Request Task; Cancellation Request Task |
 | [Twiin Authorization Cancellation Request Task](StructureDefinition-twiin-authorization-cancellation-request-task.html) | `Task` (FHIR R4) | Summary of the profiles → Authorization Cancellation Request Task; Cancellation by the Fulfiller |
 | [Twiin Workflow ServiceRequest](StructureDefinition-twiin-workflow-servicerequest.html) | `ServiceRequest` (FHIR R4) | Summary of the profiles → ServiceRequest; Request; Patient context and readability. `priority` is mustSupport. |
@@ -79,4 +79,4 @@ The capability statement imports the Twiin Subscription Server of TA Notificatio
 
 The page [Example scenarios](example-scenarios.html) shows the main scenarios with their own instances. The page [Example: reselection](example-reselection.html) shows one scenario in the Multiple Fulfillers Pattern with its own instances. The page [Example: sharing additional content](example-sharing.html) shows how the Placer shares content in Task.input and how a candidate asks for information.
 
-The examples are not taken from the TA, which contains none. Hosts, identifiers, the topic URL and the ActivityDefinition URL are invented; the type of work uses SNOMED CT 308292007, which the TA names as the code of eOverdracht.
+The examples are not taken from the TA, which contains none. Hosts, identifiers, the topic URL and the ActivityDefinition URL are invented; ServiceRequest.code uses SNOMED CT 308292007, which the TA names as the code of eOverdracht.

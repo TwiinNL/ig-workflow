@@ -1,5 +1,11 @@
 This page lists the changes per published version, newest first. The requirements are in TA Workflow; where this guide and the TA differ, the TA applies.
 
+### 0.5.0-draft
+
+- **Subscription.** Heartbeats are no longer required; the constraint 1..1 on backport-heartbeat-period is removed. *(technical)*
+- **Codes of this TA.** The code type-of-work is removed. *(technical)*
+- **Coordination Task, Cancellation Request Task.** The Task.input slice for type-of-work, and the rule that both Tasks carry the same value, are removed. *(technical)*
+
 ### 0.4.0-draft
 
 Technical specification of TA Workflow 0.4. Changes since 0.3.0-draft:

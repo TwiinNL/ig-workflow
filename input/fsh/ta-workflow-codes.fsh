@@ -11,7 +11,6 @@ Description: "Codes defined by TA Workflow for Task.code, Task.businessStatus, T
 * #awaiting-information "Awaiting information" "The Fulfiller needs more information from the Placer to continue or to decide."
 * #visit-scheduled "Visit scheduled" "A visit with the patient is scheduled."
 * #not-selected "Not selected" "The Placer has selected another candidate; the Coordination Task of this candidate is cancelled."
-* #type-of-work "Type of work" "The entry carries the type of work."
 * #available-resource "Available resource" "The entry refers, in valueReference, to one resource at the Placer that the Placer makes available to the Fulfiller."
 * #available-query "Available query" "The entry carries, in valueString, a search relative to the FHIR base of the Placer that the Placer makes available to the Fulfiller."
 * #information-request "Information request" "The entry carries, in the entry itself, a request from the Fulfiller for information it needs from the Placer."

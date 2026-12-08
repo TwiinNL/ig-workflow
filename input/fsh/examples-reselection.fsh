@@ -13,7 +13,6 @@ RuleSet: ReselectionTaskBase(focus)
 * for = Reference(Patient/3f6a2b8c-1d4e-4f7a-9b2c-5e8d1a7c4f90)
 * focus = Reference(ServiceRequest/{focus})
 * insert PlacerRequester
-* insert TypeOfWork
 
 // code fulfill and businessStatus selected are set in the same update (twiin-ct-3).
 RuleSet: ReselectionSelected
@@ -80,7 +79,7 @@ Instance: f8f11d4a-2339-4ef3-9414-b2743d3a5102
 InstanceOf: TwiinCoordinationTask
 Usage: #example
 Title: "Coordination Task: reselection step 1, A accepted"
-Description: "Step 1. The Coordination Task of candidate A after A accepted: code request-fulfillment, only the type of work in input (TA sections Multiple Fulfillers Pattern; Patient context and readability)."
+Description: "Step 1. The Coordination Task of candidate A after A accepted: code request-fulfillment, no entries in input (TA sections Multiple Fulfillers Pattern; Patient context and readability)."
 * identifier.system = "https://placer.example.org/task"
 * identifier.value = "30ebfbf0-5ef0-47ad-9074-c98ca310a5ce"
 * status = #accepted
@@ -94,7 +93,7 @@ Instance: e74fa5b7-7904-40f5-ba19-d1aed93134ba
 InstanceOf: TwiinCoordinationTask
 Usage: #example
 Title: "Coordination Task: reselection step 1, B accepted"
-Description: "Step 1. The Coordination Task of candidate B after B accepted: code request-fulfillment, only the type of work in input (TA sections Multiple Fulfillers Pattern; Patient context and readability)."
+Description: "Step 1. The Coordination Task of candidate B after B accepted: code request-fulfillment, no entries in input (TA sections Multiple Fulfillers Pattern; Patient context and readability)."
 * identifier.system = "https://placer.example.org/task"
 * identifier.value = "f49d7ad6-4e18-48b2-875f-3a97cdf119be"
 * status = #accepted

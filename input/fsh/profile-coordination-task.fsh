@@ -2,7 +2,7 @@ Profile: TwiinCoordinationTask
 Parent: $cow-coordination-task
 Id: twiin-coordination-task
 Title: "Twiin Coordination Task"
-Description: "Coordination Task under TA Workflow (TA sections Summary of the profiles → Coordination Task; Coordination Task; Status of the Coordination Task; Patient context and readability; Type of work on the Task; Sharing additional content; Search parameters; Codes of this TA)."
+Description: "Coordination Task under TA Workflow (TA sections Summary of the profiles → Coordination Task; Coordination Task; Status of the Coordination Task; Patient context and readability; Sharing additional content; Search parameters; Codes of this TA)."
 * ^status = #draft
 * ^experimental = false
 * obeys twiin-ct-1 and twiin-ct-2 and twiin-ct-3 and twiin-ct-5 and twiin-ct-6 and twiin-ct-7 and twiin-ct-8 and twiin-ct-9 and twiin-task-1
@@ -36,7 +36,10 @@ Description: "Coordination Task under TA Workflow (TA sections Summary of the pr
 * location.identifier.assigner.identifier 1..1
 * location.identifier.assigner.identifier.system 1..1
 * location.identifier.assigner.identifier.value 1..1
-* insert TypeOfWorkInput
+* input ^slicing.discriminator.type = #pattern
+* input ^slicing.discriminator.path = "type"
+* input ^slicing.rules = #open
+* input ^slicing.description = "Slice on input.type"
 * input ^comment = "The Placer sets all entries of input, except the entries with type information-request: the Fulfiller MAY add and remove those, and only the Fulfiller sets them (TA section Write access)."
 * input contains availableResource 0..* and availableQuery 0..* and informationRequest 0..*
 * input[availableResource].type = TAWorkflowCS#available-resource

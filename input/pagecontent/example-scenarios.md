@@ -1,4 +1,4 @@
-This page is informative. It shows the main scenarios of TA Workflow with their own instances. The requirements are in the TA. Instances with the same `Task.identifier` (or `ServiceRequest.identifier`) are one resource in successive states; the ids differ only because the IG holds one instance per id (TA section Identifiers of Tasks and Subscriptions). The type of work is SNOMED CT 308292007 (eOverdracht); hosts, identifiers and the topic URL are invented.
+This page is informative. It shows the main scenarios of TA Workflow with their own instances. The requirements are in the TA. Instances with the same `Task.identifier` (or `ServiceRequest.identifier`) are one resource in successive states; the ids differ only because the IG holds one instance per id (TA section Identifiers of Tasks and Subscriptions). ServiceRequest.code is SNOMED CT 308292007 (eOverdracht); hosts, identifiers and the topic URL are invented.
 
 ### Standard dataset and available entries
 
