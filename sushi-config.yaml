@@ -22,7 +22,9 @@ dependencies:
   # transitive dependencies.
   hl7.fhir.uv.subscriptions-backport.r4: 1.1.0
   # FHIR Extensions Pack version that TA Workflow names as a base specification. Without this,
-  # SUSHI and the publisher resolve the latest version.
+  # SUSHI and the publisher resolve the latest version. nl.generiekefuncties.fhir 26.2.0 asks for
+  # 5.4.1; that is deliberately not adopted as long as the build gives no errors because of it and
+  # nl.twiin.fhir.r4.notifications is on 5.3.0.
   hl7.fhir.uv.extensions.r4: 5.3.0
   # GF Addressing: Generic Functions for data exchange – Implementation Guide, version 26.2.0.
   nl.generiekefuncties.fhir: 26.2.0

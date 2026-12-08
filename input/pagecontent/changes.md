@@ -5,7 +5,7 @@ This page lists the changes per published version, newest first. The requirement
 - **Subscription.** Heartbeats are no longer required; the constraint 1..1 on backport-heartbeat-period is removed. *(technical)*
 - **Codes of this TA.** The code type-of-work is removed. *(technical)*
 - **Coordination Task, Cancellation Request Task.** The Task.input slice for type-of-work, and the rule that both Tasks carry the same value, are removed. *(technical)*
-- **Dependencies.** Added nl.generiekefuncties.fhir 26.2.0; Task.owner of the Coordination Task and the Cancellation Request Task refers to NL-GF-HealthcareService, and Task.location of the Coordination Task to NL-GF-Location. *(technical)*
+- **Dependencies.** Added nl.generiekefuncties.fhir 26.2.0, and hl7.fhir.eu.base 2.0.1 on which NL-GF-Location builds; Task.owner of the Coordination Task and the Cancellation Request Task refers to NL-GF-HealthcareService, and Task.location of the Coordination Task to NL-GF-Location. *(technical)*
 
 ### 0.4.0-draft
 

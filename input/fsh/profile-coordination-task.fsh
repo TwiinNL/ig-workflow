@@ -25,7 +25,7 @@ Description: "Coordination Task under TA Workflow (TA sections Summary of the pr
 * requester.identifier.system = $ura
 * insert OwnerHealthcareService
 * location only Reference($nl-gf-location)
-* location ^comment = "The reference identifies a Location conforming to NL-GF-Location (Generic Functions for data exchange – Implementation Guide, version 26.2.0, package nl.generiekefuncties.fhir), by the identifier from its AssignedId slice. See https://fhir.generiekefuncties.nl/26.2.0/en/"
+* location ^comment = "The reference identifies a Location conforming to NL-GF-Location (Generic Functions for data exchange – Implementation Guide, version 26.2.0, package nl.generiekefuncties.fhir), by the identifier from its AssignedId slice. See https://fhir.generiekefuncties.nl/26.2.0/index.html"
 * location.type 1..1
 * location.type = "Location"
 * location.identifier 1..1

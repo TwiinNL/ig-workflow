@@ -4,7 +4,7 @@
 RuleSet: OwnerHealthcareService
 * owner 1..1
 * owner only Reference($nl-gf-healthcareservice)
-* owner ^comment = "The reference identifies a HealthcareService conforming to NL-GF-HealthcareService (Generic Functions for data exchange – Implementation Guide, version 26.2.0, package nl.generiekefuncties.fhir), by the identifier from its AssignedId slice. See https://fhir.generiekefuncties.nl/26.2.0/en/"
+* owner ^comment = "The reference identifies a HealthcareService conforming to NL-GF-HealthcareService (Generic Functions for data exchange – Implementation Guide, version 26.2.0, package nl.generiekefuncties.fhir), by the identifier from its AssignedId slice. See https://fhir.generiekefuncties.nl/26.2.0/index.html"
 * owner.type 1..1
 * owner.type = "HealthcareService"
 * owner.identifier 1..1

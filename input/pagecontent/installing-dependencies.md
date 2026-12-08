@@ -4,7 +4,7 @@ One dependency of this implementation guide is not on the FHIR package registry 
 |---|---|---|
 | `nl.twiin.fhir.r4.notifications#0.2.0-draft` | https://fhir.twiin.nl/ig/notifications/0.2.0-draft/package.tgz | `041cb3d7b5f4fad02d46dec47c1f6e350a9441f522c394776269ff6fddc1f995` |
 
-This is the URL and checksum used in the CI of this guide. The other dependencies are on the registry, including `nl.generiekefuncties.fhir#26.2.0` ([Generic Functions for data exchange – Implementation Guide, version 26.2.0](https://fhir.generiekefuncties.nl/26.2.0/en/)).
+This is the URL and checksum used in the CI of this guide. The other dependencies are on the registry, including `nl.generiekefuncties.fhir#26.2.0` ([Generic Functions for data exchange – Implementation Guide, version 26.2.0](https://fhir.generiekefuncties.nl/26.2.0/index.html)).
 
 ### Putting the packages in the local package cache
 
