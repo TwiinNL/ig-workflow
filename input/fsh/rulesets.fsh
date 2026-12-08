@@ -1,9 +1,10 @@
-// Task.owner of the Coordination Task and the Cancellation Request Task: a HealthcareService, as
-// profiled by GF Addressing, identified by the identifier from its AssignedId slice.
+// Task.owner of the Coordination Task and the Cancellation Request Task: a HealthcareService
+// conforming to NL-GF-HealthcareService (nl.generiekefuncties.fhir 26.2.0), identified by the
+// identifier from its AssignedId slice.
 RuleSet: OwnerHealthcareService
 * owner 1..1
-* owner only Reference(HealthcareService)
-* owner ^comment = "The reference identifies a HealthcareService as profiled by GF Addressing (NL-GF-HealthcareService), by the identifier from its AssignedId slice. See https://minvws.github.io/generiekefuncties-docs"
+* owner only Reference($nl-gf-healthcareservice)
+* owner ^comment = "The reference identifies a HealthcareService conforming to NL-GF-HealthcareService (Generic Functions for data exchange – Implementation Guide, version 26.2.0, package nl.generiekefuncties.fhir), by the identifier from its AssignedId slice. See https://fhir.generiekefuncties.nl/26.2.0/en/"
 * owner.type 1..1
 * owner.type = "HealthcareService"
 * owner.identifier 1..1

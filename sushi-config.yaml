@@ -24,6 +24,11 @@ dependencies:
   # FHIR Extensions Pack version that TA Workflow names as a base specification. Without this,
   # SUSHI and the publisher resolve the latest version.
   hl7.fhir.uv.extensions.r4: 5.3.0
+  # GF Addressing: Generic Functions for data exchange – Implementation Guide, version 26.2.0.
+  nl.generiekefuncties.fhir: 26.2.0
+  # Same version as in nl.generiekefuncties.fhir 26.2.0. Listed because NL-GF-Location is based on
+  # location-eu-core and SUSHI does not load transitive dependencies.
+  hl7.fhir.eu.base: 2.0.1
 
 parameters:
   pin-canonicals: pin-multiples

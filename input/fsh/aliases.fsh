@@ -4,3 +4,5 @@ Alias: $cow-cancellation-request-task = http://hl7.org/fhir/uv/cow/StructureDefi
 Alias: $twiin-subscription = https://fhir.twiin.nl/ig/notifications/StructureDefinition/twiin-subscription
 Alias: $data-absent-reason = http://hl7.org/fhir/StructureDefinition/data-absent-reason
 Alias: $ura = http://fhir.nl/fhir/NamingSystem/ura
+Alias: $nl-gf-healthcareservice = https://fhir.generiekefuncties.nl/StructureDefinition/nl-gf-healthcareservice
+Alias: $nl-gf-location = https://fhir.generiekefuncties.nl/StructureDefinition/nl-gf-location
